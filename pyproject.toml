@@ -13,7 +13,7 @@ dependencies = [
     "gym==0.23.0",
     "torch>=2.14.1",
     "torchvision>=0.23.0",
-    "transformers>=5.0.0",
+    "transformers>=5.25.0",
     "trl>=1.14.1",
     # Pin this FA4 beta because we patch its backward internals for determinism and verified released weights with it.
     "flash-attn-4[cu13]==4.0.0b33",
